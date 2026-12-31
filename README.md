@@ -1,4 +1,4 @@
-# Mero App (Sprint 2 frontend)
+# Ghar Khoj (Sprint 2 frontend)
 
 Next.js, Tailwind CSS, react-hook-form and class-validator.
 
