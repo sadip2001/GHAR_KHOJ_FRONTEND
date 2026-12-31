@@ -38,7 +38,7 @@ export default function RegisterForm() {
         <FormField label="Confirm password" type="password" autoComplete="new-password"
           registration={register("confirmPassword")} error={errors.confirmPassword?.message} />
         <button type="submit" disabled={isSubmitting}
-          className="w-full rounded-md bg-rose-700 py-2 font-medium text-white disabled:opacity-50">
+          className="w-full rounded-md bg-primary py-2 font-medium text-white disabled:opacity-50">
           Create account
         </button>
       </form>

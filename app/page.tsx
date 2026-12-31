@@ -1,19 +1,15 @@
-import Image from "next/image";
 import Link from "next/link";
 
-export default function HomePage() {
+export default function LandingPage() {
   return (
-    <section className="mx-auto max-w-2xl py-12">
-      <Image src="/image.jpeg" alt="" width={960} height={320} preload className="mb-8 w-full rounded-md" />
-      <h1 className="text-5xl font-bold leading-tight">Namaste. Your account starts here.</h1>
-      <p className="mt-4 text-lg text-slate-600">
-        Create an account, log in, or recover your password.
-      </p>
-      <div className="mt-8 flex gap-4">
-        <Link href="/register" className="rounded-md bg-rose-700 px-5 py-3 font-medium text-white">
+    <section className="mx-auto max-w-4xl rounded-3xl bg-primary px-8 py-16 text-white sm:px-14">
+      <h1 className="max-w-lg text-4xl font-bold sm:text-5xl">Find your next home with GharKhoj</h1>
+      <p className="mt-4 max-w-md text-lg text-white/85">Create an account or log in to get started.</p>
+      <div className="mt-8 flex flex-wrap gap-4">
+        <Link href="/register" className="rounded-xl bg-white px-6 py-3 font-semibold text-primary">
           Create account
         </Link>
-        <Link href="/login" className="rounded-md border border-slate-400 px-5 py-3 font-medium">
+        <Link href="/login" className="rounded-xl border border-white px-6 py-3 font-semibold">
           Log in
         </Link>
       </div>

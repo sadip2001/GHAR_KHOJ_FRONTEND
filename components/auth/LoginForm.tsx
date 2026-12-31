@@ -31,7 +31,7 @@ export default function LoginForm() {
         <FormField label="Password" type="password" autoComplete="current-password"
           registration={register("password")} error={errors.password?.message} />
         <button type="submit" disabled={isSubmitting}
-          className="w-full rounded-md bg-rose-700 py-2 font-medium text-white disabled:opacity-50">
+          className="w-full rounded-md bg-primary py-2 font-medium text-white disabled:opacity-50">
           Log in
         </button>
       </form>

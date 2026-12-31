@@ -27,7 +27,7 @@ export default function ForgetPasswordForm() {
         <FormField label="Email" type="email" autoComplete="email"
           registration={register("email")} error={errors.email?.message} />
         <button type="submit" disabled={isSubmitting}
-          className="w-full rounded-md bg-rose-700 py-2 font-medium text-white disabled:opacity-50">
+          className="w-full rounded-md bg-primary py-2 font-medium text-white disabled:opacity-50">
           Send reset link
         </button>
       </form>
