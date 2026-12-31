@@ -34,6 +34,7 @@ export default function RegisterForm() {
         <FormField label="Password" type="password" autoComplete="new-password"
           registration={register("password")} error={errors.password?.message} />
         <PasswordStrength password={password} />
+        <p className="text-sm text-slate-500">At least 8 characters, with a capital letter and a number.</p>
         <FormField label="Confirm password" type="password" autoComplete="new-password"
           registration={register("confirmPassword")} error={errors.confirmPassword?.message} />
         <button type="submit" disabled={isSubmitting}
