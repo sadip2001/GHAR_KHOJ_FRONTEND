@@ -5,10 +5,12 @@ import { useForm } from "react-hook-form";
 import { classValidatorResolver } from "@hookform/resolvers/class-validator";
 import FormField from "./FormField";
 import { LoginDto } from "@/lib/dto/login.dto";
+import { useRouter } from "next/navigation";
 
 const resolver = classValidatorResolver(LoginDto);
 
 export default function LoginForm() {
+  const router = useRouter();
   const { register, handleSubmit, reset, formState: { errors, isSubmitting } } =
     useForm<LoginDto>({
       resolver,
@@ -18,7 +20,7 @@ export default function LoginForm() {
   // Runs only when every validation rule passes
   const onSubmit = () => {
     alert("Ready to send to backend");
-    reset();
+    router.push("/home");
   };
 
   return (
