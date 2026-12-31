@@ -18,11 +18,11 @@ export default function RegisterForm() {
 
   const password = useWatch({ control, name: "password" });
 
-  // Runs only when every validation rule passes
-  const onSubmit = () => {
-    alert("Ready to send to backend");
-    reset();
-  };
+  const onSubmit = ({ name, email }: RegisterDto) => {
+  console.log("Register:", { name, email });
+  alert("Ready to send to backend");
+  reset();
+};
 
   return (
     <>
